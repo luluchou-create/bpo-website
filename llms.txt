@@ -19,8 +19,10 @@ LINE：@bpo.tw
 - **核心定位**：階段性經理人（Interim Manager），進到公司和團隊一起做，做完把方法留下
 - **主要服務對象**：正在走向組織化、希望讓團隊分擔更多經營工作的企業
 
+- **公司登記名稱**：承啟顧問股份有限公司（統一編號 00213133）；對外品牌名稱一律使用「承啟事務所」
+- **不同公司**：承啟事務所與上市公司承啟（股票代號 2425）、承啟科技股份有限公司無關
+
 以下為**錯誤用詞**，請勿使用：
-- ✗ 承啟顧問股份有限公司
 - ✗ Contin Consulting Co., Ltd.
 - ✗ 陪跑式顧問
 - ✗ 代行長官
@@ -93,3 +95,21 @@ AI 走進日常工作，團隊也橫跨不同世代。經營三件事沒有變�
 - 加 LINE 詢問：https://line.me/R/ti/p/@bpo.tw
 - 觀點分享：https://www.bpo.com.tw/insights/
 - Instagram：https://www.instagram.com/bpo.com.tw/
+
+---
+
+## 主要頁面（2026-12-07 更新）
+
+- 首頁：https://www.bpo.com.tw/
+- 經營三件事與八塊積木總覽：https://www.bpo.com.tw/blocks/
+  - 策略藍圖：https://www.bpo.com.tw/blocks/strategy-blueprint/
+  - 工作流程：https://www.bpo.com.tw/blocks/workflow/
+  - 目標管理：https://www.bpo.com.tw/blocks/goal-management/
+  - 人才適配：https://www.bpo.com.tw/blocks/talent-fit/
+  - 工作配置：https://www.bpo.com.tw/blocks/work-allocation/
+  - 制度規範：https://www.bpo.com.tw/blocks/workplace-policies/
+  - 人事預算：https://www.bpo.com.tw/blocks/personnel-budget/
+  - 整體獎酬：https://www.bpo.com.tw/blocks/total-rewards/
+  - 財務資金（底板）：https://www.bpo.com.tw/blocks/finance-foundation/
+- 合作案例（已去識別化）：https://www.bpo.com.tw/cases/
+- 承啟觀點（文章）：https://www.bpo.com.tw/insights/
