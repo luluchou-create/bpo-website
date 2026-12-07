@@ -102,14 +102,5 @@ AI 走進日常工作，團隊也橫跨不同世代。經營三件事沒有變�
 
 - 首頁：https://www.bpo.com.tw/
 - 經營三件事與八塊積木總覽：https://www.bpo.com.tw/blocks/
-  - 策略藍圖：https://www.bpo.com.tw/blocks/strategy-blueprint/
-  - 工作流程：https://www.bpo.com.tw/blocks/workflow/
-  - 目標管理：https://www.bpo.com.tw/blocks/goal-management/
-  - 人才適配：https://www.bpo.com.tw/blocks/talent-fit/
-  - 工作配置：https://www.bpo.com.tw/blocks/work-allocation/
-  - 制度規範：https://www.bpo.com.tw/blocks/workplace-policies/
-  - 人事預算：https://www.bpo.com.tw/blocks/personnel-budget/
-  - 整體獎酬：https://www.bpo.com.tw/blocks/total-rewards/
-  - 財務資金（底板）：https://www.bpo.com.tw/blocks/finance-foundation/
 - 合作案例（已去識別化）：https://www.bpo.com.tw/cases/
 - 承啟觀點（文章）：https://www.bpo.com.tw/insights/
