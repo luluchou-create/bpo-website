@@ -1131,6 +1131,55 @@ p,li,.bk-desc,.sig-why{text-wrap:pretty}
 .ai-grp-h:first-child{margin-top:0}
 .ai-grp-h b{font-size:16px;color:var(--brand)}
 .ai-grp-h span{font-size:13px;color:var(--muted)}
+/* 經營三件事（2026.12.07 改版）：積木圖就是內容 */
+.tri{display:flex;flex-direction:column;gap:14px;max-width:980px;margin:0 auto}
+.brk{position:relative;display:flex;align-items:center;justify-content:center;border-radius:8px;color:#fff;text-decoration:none;font-weight:700;--c:#D06A24;--e:#8F4414;background:var(--c);box-shadow:0 6px 0 var(--e),0 12px 18px rgba(38,48,69,.18)}
+/* 積木頂端的凸點 */
+.brk.stud::before,.brk-top::before,.tri-stack .brk:first-child::before{content:"";position:absolute;left:22px;right:22px;top:-7px;height:8px;background:radial-gradient(ellipse 13px 8px at 50% 100%,var(--c) 0 96%,transparent 100%) 0 0/52px 8px;background-repeat:space no-repeat}
+/* 頂層：經營戰情室 */
+.brk-top{--c:var(--brand2);--e:#0d1220;gap:6px 18px;flex-wrap:wrap;padding:18px 26px;margin-top:10px}
+.brk-top b{font-size:20px;letter-spacing:.08em}
+.brk-top span{font-size:14px;font-weight:500;color:#c9cfdb}
+/* 中層：三件事，每一欄是一疊積木 */
+.tri-cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:stretch}
+.tri-col{display:flex;flex-direction:column}
+.tri-k{display:flex;align-items:center;gap:8px;margin:0;font-size:15px;font-weight:700;color:var(--brand);letter-spacing:.08em}
+.tri-k i{font:700 13px/1 var(--num);font-style:normal;color:var(--accent2)}
+.tri-q{overflow-wrap:normal;word-break:keep-all;margin:4px 0 22px;font-size:14px;line-height:1.7;color:var(--muted);min-height:3.4em}
+.tri-stack{flex:1;display:flex;flex-direction:column;justify-content:flex-end;gap:8px}
+.tri-stack .brk{height:56px;font-size:16px;letter-spacing:.08em}
+.tri-dir .brk{--c:#C9611E;--e:#8A3F12}
+.tri-ppl .brk{--c:#D9732C;--e:#984A17}
+.tri-mon .brk{--c:#E8833A;--e:#A5541C}
+/* 底板：財務資金 */
+.brk-base{--c:var(--teal);--e:#1E7468;justify-content:space-between;flex-wrap:wrap;gap:8px 20px;padding:18px 26px;margin-top:4px}
+.brk-base p{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 16px;margin:0;font-size:14px;font-weight:500;color:rgba(255,255,255,.9)}
+.brk-base b{font-size:17px;color:#fff;letter-spacing:.06em}
+.tri-more{background:none;border:0;padding:0;font:700 14px var(--font);color:#fff;cursor:pointer;white-space:nowrap}
+.tri-more:hover{text-decoration:underline}
+/* 進入畫面時：底板先落下，積木由下往上一塊一塊疊上去 */
+.tri.armed .brk{opacity:0}
+.tri.in .brk{animation:brkDrop .6s cubic-bezier(.3,.7,.3,1.25) var(--d,0s) both}
+@keyframes brkDrop{0%{opacity:0;transform:translateY(-28px)}60%{opacity:1}100%{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.tri.armed .brk{opacity:1}.tri.in .brk{animation:none}}
+/* 四步走 */
+.tri-foot{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px 20px;max-width:980px;margin:26px auto 0;padding:0 4px;font-size:14px;color:var(--muted)}
+.tri-foot p{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin:0}
+.tri-foot b{color:var(--brand)}
+.tri-steps{font-weight:700;color:var(--brand);display:inline-flex;flex-wrap:wrap;gap:2px 0}
+.tri-steps>span{white-space:nowrap}
+.tri-steps em{font-style:normal;color:var(--accent2);margin:0 8px}
+.tri-all{font-weight:700;color:var(--accent);text-decoration:none;white-space:nowrap}
+.tri-all:hover{text-decoration:underline}
+@media(max-width:760px){
+  .tri-cols{gap:10px}
+  .tri-k{flex-direction:column;align-items:flex-start;gap:2px;font-size:14px}
+  .tri-q{font-size:12.5px;min-height:5.2em;margin-bottom:18px}
+  .tri-stack .brk{height:48px;font-size:13.5px;letter-spacing:.02em}
+  .tri-stack .brk:first-child::before{left:10px;right:10px;background-size:40px 8px}
+  .brk-top,.brk-base{padding:16px 18px}
+}
+
 </style>
 </head>
 <body>
@@ -1229,7 +1278,7 @@ p,li,.bk-desc,.sig-why{text-wrap:pretty}
     </div>
   </section>
 
-  <!-- 3. 經營三件事：定錨方向、知人善任、激勵留才，匯成經營戰情室 -->
+  <!-- 3. 經營三件事（2026.12.07 改版，積木不可點選）：積木圖就是內容——底板撐住三件事，三件事疊成經營戰情室 -->
   <section class="sec offers blocks" id="offers">
     <div class="inner">
       <div class="sec-head" data-reveal>
@@ -1238,72 +1287,51 @@ p,li,.bk-desc,.sig-why{text-wrap:pretty}
         <h2 class="sec-title">{{OFFER_TITLE}}</h2>
         <p class="sec-sub">{{OFFER_SUB}}</p>
       </div>
-      <div class="bk-grid">
-        <div class="bk-list" data-reveal>
-          <div class="bk-top"><span class="bk-top-h"><b class="bk-top-chip">頂層</b><strong>經營戰情室</strong></span><span>經營全貌集中在同一個畫面，每一次決策都有依據。</span></div>
-          <div class="bk-rows" role="group" aria-label="經營三件事">
-          <button type="button" class="bk-row" data-area="direction" data-label="定錨方向" data-q="方向如何成為整個組織的共同語言？" aria-pressed="false">
-            <span class="bk-row-h"><span class="bk-tag">定錨方向</span><span class="bk-q">方向如何成為整個組織的共同語言？</span></span>
-            <span class="bk-desc">從策略梳理出組織圖、長期方向與策略架構，再拆成工作與目標，讓方向一路對得上成果；對外，也讓市場看懂這個方向。</span>
-            <span class="bk-chips"><span>策略藍圖</span><span>工作流程</span><span>目標管理</span><span class="bk-chip-grp"><span class="bk-chip-lab">對外</span><span class="bk-chip-out">業務拓展</span><span class="bk-chip-out">品牌市場</span></span></span>
-          </button>
-          <button type="button" class="bk-row" data-area="people" data-label="知人善任" data-q="組織成長時，如何讓每個人都發揮所長？" aria-pressed="false">
-            <span class="bk-row-h"><span class="bk-tag">知人善任</span><span class="bk-q">組織成長時，如何讓每個人都發揮所長？</span></span>
-            <span class="bk-desc">依特質讓每個人發揮所長，在合適的時間做好工作分配與安排，各項管理也都有明確的制度可依循。</span>
-            <span class="bk-chips"><span>人才適配</span><span>工作配置</span><span>制度規範</span></span>
-          </button>
-          <button type="button" class="bk-row" data-area="money" data-label="激勵留才" data-q="獎酬如何與職責、貢獻相稱？" aria-pressed="false">
-            <span class="bk-row-h"><span class="bk-tag">激勵留才</span><span class="bk-q">獎酬如何與職責、貢獻相稱？</span></span>
-            <span class="bk-desc">薪酬是企業對團隊最重要的承諾之一。預先規劃人事預算，讓獎酬與職務相稱，也減少人才流動帶來的隱性耗損。</span>
-            <span class="bk-chips"><span>人事預算</span><span>整體獎酬</span></span>
-          </button>
-          </div>
+
+      <div class="tri" data-reveal role="group" aria-label="經營三件事積木圖：財務資金為底板，其上是定錨方向、知人善任、激勵留才，最上方是經營戰情室">
+        <div class="brk brk-top" style="--d:1.5s">
+          <b>經營戰情室</b><span>三件事的數字與進度，集中在同一個畫面</span>
         </div>
-        <div class="bk-stage">
-          <div>
-            <p class="bk-stage-k">由下往上，一層一層建構經營戰情室</p>
-            <p class="bk-stage-t">從方向到人才，再到獎酬</p>
-          </div>
-          <div class="bk-scene-wrap">
-            <div class="bk-scene" role="img" aria-label="立體積木堆疊：最底下是財務資金底板，往上是定錨方向（策略藍圖、工作流程、目標管理），中層是知人善任（人才適配、工作配置、制度規範），上層是激勵留才（人事預算、整體獎酬），最上方是經營戰情室">
-              <div class="bk-plane bk3" aria-hidden="true">
-                <div class="bk-baseplate"><b>財務資金・底板</b></div>
-                <div class="bk-t bk-dir bk-l0" data-bk="direction" style="left:0;top:0;width:300px;height:92px"><b>策略藍圖</b></div>
-                <div class="bk-t bk-dir bk-l0 bk-d2" data-bk="direction" style="left:0;top:104px;width:300px;height:92px"><b>工作流程</b></div>
-                <div class="bk-t bk-dir bk-l0 bk-d3" data-bk="direction" style="left:0;top:208px;width:300px;height:92px"><b>目標管理</b></div>
-                <div class="bk-t bk-ppl bk-m1 bk-d4" data-bk="people" style="left:16px;top:16px;width:80px;height:268px"><b>人才適配</b></div>
-                <div class="bk-t bk-ppl bk-m1 bk-d5" data-bk="people" style="left:110px;top:16px;width:80px;height:268px"><b>工作配置</b></div>
-                <div class="bk-t bk-ppl bk-m1 bk-d6" data-bk="people" style="left:204px;top:16px;width:80px;height:268px"><b>制度規範</b></div>
-                <div class="bk-t bk-mon bk-m2 bk-d7" data-bk="money" style="left:36px;top:36px;width:228px;height:108px"><b>人事預算</b></div>
-                <div class="bk-t bk-mon bk-m2 bk-d8" data-bk="money" style="left:36px;top:156px;width:228px;height:108px"><b>整體獎酬</b></div>
-                <div class="bk-m3w"><div class="bk-float"><div class="bk-t bk-top-t on" data-bk="top"><b>經營戰情室</b><small>一張圖看清經營全局</small></div></div></div>
-              </div>
+
+        <div class="tri-cols">
+          <div class="tri-col tri-dir">
+            <p class="tri-k"><i>01</i>定錨方向</p>
+            <p class="tri-q">方向如何成為<wbr>整個組織的<wbr>共同語言？</p>
+            <div class="tri-stack">
+              <div class="brk" style="--d:.75s">目標管理</div>
+              <div class="brk" style="--d:.5s">工作流程</div>
+              <div class="brk" style="--d:.25s">策略藍圖</div>
             </div>
           </div>
-          <p class="bk-now" aria-live="polite"><b id="bkNowLabel">經營戰情室</b><span id="bkNowQ">一張圖看清經營全局</span></p>
+          <div class="tri-col tri-ppl">
+            <p class="tri-k"><i>02</i>知人善任</p>
+            <p class="tri-q">組織成長時，<wbr>如何讓每個人<wbr>都發揮所長？</p>
+            <div class="tri-stack">
+              <div class="brk" style="--d:1.05s">制度規範</div>
+              <div class="brk" style="--d:.85s">工作配置</div>
+              <div class="brk" style="--d:.65s">人才適配</div>
+            </div>
+          </div>
+          <div class="tri-col tri-mon">
+            <p class="tri-k"><i>03</i>激勵留才</p>
+            <p class="tri-q">獎酬如何<wbr>與職責、<wbr>貢獻相稱？</p>
+            <div class="tri-stack">
+              <div class="brk" style="--d:1.25s">整體獎酬</div>
+              <div class="brk" style="--d:1.05s">人事預算</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="brk brk-base" style="--d:0s">
+          <p><b>底板｜財務資金</b><span>資金節奏、年度預算與募資規劃，讓每一塊積木站得穩</span></p>
+          <button type="button" class="tri-more" onclick="goToCaseFilter('role-fin')">查看相關案例 →</button>
         </div>
       </div>
-      <div class="bk-base" data-reveal>
-        <div class="bk-base-h"><span class="bk-tag">底板</span><b>財務資金</b></div>
-        <p>積木要疊得穩，先要有一塊底板。資金節奏、年度預算與募資規劃，讓每一塊積木都有足夠的底氣。</p>
-        <button type="button" class="bk-base-more" onclick="goToCaseFilter('role-fin')">查看相關案例 →</button>
+
+      <div class="tri-foot" data-reveal>
+        <p><b>每一塊積木都分四步走</b><span class="tri-steps"><span>看清現況</span><span><em>→</em>訂第一條規則</span><span><em>→</em>串成制度</span><span><em>→</em>連到全局</span></span><span class="tri-hint">做到現階段夠用就好，之後再往上接。</span></p>
+        <a class="tri-all" href="/blocks/">經營三件事總覽 →</a>
       </div>
-      <div class="bk-path" data-reveal>
-        <span class="bk-path-h">每一塊積木都分四步走</span>
-        <ol><li>看清現況</li><li>訂第一條規則</li><li>串成制度</li><li>連到全局</li></ol>
-        <p>做到現階段夠用就好，之後再一層一層往上接。</p>
-      </div>
-      <!-- 2026.12.07 SEO：每塊積木的獨立說明頁（讓搜尋引擎與 AI 搜尋找得到） -->
-      <nav class="bk-links" aria-label="八塊積木說明" data-reveal>
-        <p class="bk-links-h">中小企業常從哪一塊開始？看每塊積木的說明</p>
-        <ul>
-          <li><small>定錨方向</small><a href="/blocks/strategy-blueprint/">策略藍圖</a><a href="/blocks/workflow/">工作流程</a><a href="/blocks/goal-management/">目標管理</a></li>
-          <li><small>知人善任</small><a href="/blocks/talent-fit/">人才適配</a><a href="/blocks/work-allocation/">工作配置</a><a href="/blocks/workplace-policies/">制度規範</a></li>
-          <li><small>激勵留才</small><a href="/blocks/personnel-budget/">人事預算</a><a href="/blocks/total-rewards/">整體獎酬</a></li>
-          <li><small>底板</small><a href="/blocks/finance-foundation/">財務資金</a><a class="bk-links-all" href="/blocks/">經營三件事總覽 →</a></li>
-        </ul>
-      </nav>
-      <p class="bk-note">AI 走進日常工作，團隊也橫跨不同世代。經營三件事沒有變，每一塊積木的做法跟著時代更新。</p>
     </div>
   </section>
 
