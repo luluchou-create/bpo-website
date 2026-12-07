@@ -30,7 +30,17 @@
   "email": "info@bpo.com.tw",
   "description": "承啟事務所以階段性專業經理人的角色，陪正在走向組織化的企業，以財務資金為底板，從定錨方向、知人善任、激勵留才三件事出發：把經營目標拆成各部門追得到的數字，把日常工作整理成流程，分清楚哪些交給系統、哪些由人把關，一塊一塊建構經營戰情室。",
   "areaServed": "TW",
-  "sameAs": ["https://www.instagram.com/bpo.com.tw/", "https://line.me/R/ti/p/@bpo.tw", "https://vocus.cc/user/@BPOSharing"]
+  "legalName": "承啟顧問股份有限公司",
+  "taxID": "00213133",
+  "disambiguatingDescription": "承啟事務所（BPO，Build & Pave Office）為台灣的階段性專業經理人團隊，正式登記名稱為承啟顧問股份有限公司；與上市公司承啟（股票代號 2425）、承啟科技股份有限公司為不同公司。",
+  "knowsAbout": ["中小企業組織與人資制度", "策略藍圖", "工作流程", "目標管理", "人才適配", "工作配置", "制度規範", "人事預算", "整體獎酬", "財務資金與募資規劃", "經營戰情室", "AI 導入與工作重新設計"],
+  "audience": {"@type": "BusinessAudience", "name": "正在走向組織化的中小企業經營者"},
+  "sameAs": ["https://www.instagram.com/bpo.com.tw/", "https://line.me/R/ti/p/@bpo.tw", "https://vocus.cc/user/@BPOSharing"],
+  "subjectOf": [
+    {"@type": "WebPage", "name": "經營三件事與八塊積木", "url": "https://www.bpo.com.tw/blocks/"},
+    {"@type": "WebPage", "name": "承啟合作案例", "url": "https://www.bpo.com.tw/cases/"},
+    {"@type": "WebPage", "name": "承啟觀點", "url": "https://www.bpo.com.tw/insights/"}
+  ]
 }
 </script>
 <meta name="theme-color" content="#263045"/>
@@ -1061,6 +1071,20 @@ nav{max-width:100vw}
 @media(prefers-reduced-motion:reduce){.bk-m1,.bk-m2,.bk-m3w{animation:none}}
 
 
+/* 2026-12-07 SEO：積木說明頁連結、案例卡「看完整案例」 */
+.bk-links{margin:20px 0 0;padding:18px 22px;border:1px solid var(--border);border-radius:var(--r8);background:var(--white)}
+.bk-links-h{margin:0 0 10px;font-size:14px;font-weight:700;color:var(--brand);letter-spacing:.04em}
+.bk-links ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px 18px}
+.bk-links li{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;font-size:14px}
+.bk-links small{flex-basis:100%;font-size:12px;color:var(--muted);letter-spacing:.06em}
+.bk-links a{color:var(--brand);text-decoration:none;border-bottom:1px solid var(--border);line-height:1.8}
+.bk-links a:hover{color:var(--accent);border-color:var(--accent)}
+.bk-links a.bk-links-all{color:var(--accent)}
+@media(max-width:860px){.bk-links ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.case-more{display:inline-block;margin-top:14px;font-size:13.5px;font-weight:700;color:var(--accent);text-decoration:none;border-bottom:1px solid transparent}
+.case-more:hover{border-color:var(--accent)}
+.tab-panel .case-more{display:none}
+
 /* 2026-11-26 架構對齊：四步、財務底板、積木標籤、AI 成果分組 */
 /* 全站中文斷行：只在標點與完整詞組處換行，不把詞或數字片語拆開 */
 body{line-break:strict;word-break:keep-all;overflow-wrap:anywhere}
@@ -1269,6 +1293,16 @@ p,li,.bk-desc,.sig-why{text-wrap:pretty}
         <ol><li>看清現況</li><li>訂第一條規則</li><li>串成制度</li><li>連到全局</li></ol>
         <p>做到現階段夠用就好，之後再一層一層往上接。</p>
       </div>
+      <!-- 2026.12.07 SEO：每塊積木的獨立說明頁（讓搜尋引擎與 AI 搜尋找得到） -->
+      <nav class="bk-links" aria-label="八塊積木說明" data-reveal>
+        <p class="bk-links-h">中小企業常從哪一塊開始？看每塊積木的說明</p>
+        <ul>
+          <li><small>定錨方向</small><a href="/blocks/strategy-blueprint/">策略藍圖</a><a href="/blocks/workflow/">工作流程</a><a href="/blocks/goal-management/">目標管理</a></li>
+          <li><small>知人善任</small><a href="/blocks/talent-fit/">人才適配</a><a href="/blocks/work-allocation/">工作配置</a><a href="/blocks/workplace-policies/">制度規範</a></li>
+          <li><small>激勵留才</small><a href="/blocks/personnel-budget/">人事預算</a><a href="/blocks/total-rewards/">整體獎酬</a></li>
+          <li><small>底板</small><a href="/blocks/finance-foundation/">財務資金</a><a class="bk-links-all" href="/blocks/">經營三件事總覽 →</a></li>
+        </ul>
+      </nav>
       <p class="bk-note">AI 走進日常工作，團隊也橫跨不同世代。經營三件事沒有變，每一塊積木的做法跟著時代更新。</p>
     </div>
   </section>
