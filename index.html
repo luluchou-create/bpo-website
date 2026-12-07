@@ -1148,7 +1148,6 @@ p,li,.bk-desc,.sig-why{text-wrap:pretty}
 .tri-q{overflow-wrap:normal;word-break:keep-all;margin:4px 0 22px;font-size:14px;line-height:1.7;color:var(--muted);min-height:3.4em}
 .tri-stack{flex:1;display:flex;flex-direction:column;justify-content:flex-end;gap:8px}
 .tri-stack .brk{height:56px;font-size:16px;letter-spacing:.08em}
-.tri-stack .brk:hover{filter:brightness(1.08)}
 .tri-dir .brk{--c:#C9611E;--e:#8A3F12}
 .tri-ppl .brk{--c:#D9732C;--e:#984A17}
 .tri-mon .brk{--c:#E8833A;--e:#A5541C}
@@ -1156,8 +1155,6 @@ p,li,.bk-desc,.sig-why{text-wrap:pretty}
 .brk-base{--c:var(--teal);--e:#1E7468;justify-content:space-between;flex-wrap:wrap;gap:8px 20px;padding:18px 26px;margin-top:4px}
 .brk-base p{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 16px;margin:0;font-size:14px;font-weight:500;color:rgba(255,255,255,.9)}
 .brk-base b{font-size:17px;color:#fff;letter-spacing:.06em}
-.brk-base a{color:#fff;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.55)}
-.brk-base a:hover{border-color:#fff}
 .tri-more{background:none;border:0;padding:0;font:700 14px var(--font);color:#fff;cursor:pointer;white-space:nowrap}
 .tri-more:hover{text-decoration:underline}
 /* 進入畫面時：底板先落下，積木由下往上一塊一塊疊上去 */
@@ -1281,7 +1278,7 @@ p,li,.bk-desc,.sig-why{text-wrap:pretty}
     </div>
   </section>
 
-  <!-- 3. 經營三件事（2026.12.07 改版）：積木圖就是內容——底板撐住三件事，三件事疊成經營戰情室 -->
+  <!-- 3. 經營三件事（2026.12.07 改版，積木不可點選）：積木圖就是內容——底板撐住三件事，三件事疊成經營戰情室 -->
   <section class="sec offers blocks" id="offers">
     <div class="inner">
       <div class="sec-head" data-reveal>
@@ -1301,32 +1298,32 @@ p,li,.bk-desc,.sig-why{text-wrap:pretty}
             <p class="tri-k"><i>01</i>定錨方向</p>
             <p class="tri-q">方向如何成為<wbr>整個組織的<wbr>共同語言？</p>
             <div class="tri-stack">
-              <a class="brk" style="--d:.75s" href="/blocks/goal-management/">目標管理</a>
-              <a class="brk" style="--d:.5s" href="/blocks/workflow/">工作流程</a>
-              <a class="brk" style="--d:.25s" href="/blocks/strategy-blueprint/">策略藍圖</a>
+              <div class="brk" style="--d:.75s">目標管理</div>
+              <div class="brk" style="--d:.5s">工作流程</div>
+              <div class="brk" style="--d:.25s">策略藍圖</div>
             </div>
           </div>
           <div class="tri-col tri-ppl">
             <p class="tri-k"><i>02</i>知人善任</p>
             <p class="tri-q">組織成長時，<wbr>如何讓每個人<wbr>都發揮所長？</p>
             <div class="tri-stack">
-              <a class="brk" style="--d:1.05s" href="/blocks/workplace-policies/">制度規範</a>
-              <a class="brk" style="--d:.85s" href="/blocks/work-allocation/">工作配置</a>
-              <a class="brk" style="--d:.65s" href="/blocks/talent-fit/">人才適配</a>
+              <div class="brk" style="--d:1.05s">制度規範</div>
+              <div class="brk" style="--d:.85s">工作配置</div>
+              <div class="brk" style="--d:.65s">人才適配</div>
             </div>
           </div>
           <div class="tri-col tri-mon">
             <p class="tri-k"><i>03</i>激勵留才</p>
             <p class="tri-q">獎酬如何<wbr>與職責、<wbr>貢獻相稱？</p>
             <div class="tri-stack">
-              <a class="brk" style="--d:1.25s" href="/blocks/total-rewards/">整體獎酬</a>
-              <a class="brk" style="--d:1.05s" href="/blocks/personnel-budget/">人事預算</a>
+              <div class="brk" style="--d:1.25s">整體獎酬</div>
+              <div class="brk" style="--d:1.05s">人事預算</div>
             </div>
           </div>
         </div>
 
         <div class="brk brk-base" style="--d:0s">
-          <p><b>底板｜<a href="/blocks/finance-foundation/">財務資金</a></b><span>資金節奏、年度預算與募資規劃，讓每一塊積木站得穩</span></p>
+          <p><b>底板｜財務資金</b><span>資金節奏、年度預算與募資規劃，讓每一塊積木站得穩</span></p>
           <button type="button" class="tri-more" onclick="goToCaseFilter('role-fin')">查看相關案例 →</button>
         </div>
       </div>
