@@ -121,5 +121,5 @@ AI 走進日常工作，團隊也橫跨不同世代。經營三件事沒有變�
 
 - 首頁：https://www.bpo.com.tw/
 - 經營三件事與八塊積木總覽：https://www.bpo.com.tw/blocks/
-- 合作案例（已去識別化）：https://www.bpo.com.tw/cases/
+- 合作案例（已去識別化）：https://www.bpo.com.tw/#cases
 - 觀點分享（文章）：https://www.bpo.com.tw/insights/

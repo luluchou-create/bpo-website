@@ -38,7 +38,7 @@
   "sameAs": ["https://www.instagram.com/bpo.com.tw/", "https://line.me/R/ti/p/@bpo.tw", "https://vocus.cc/user/@BPOSharing"],
   "subjectOf": [
     {"@type": "WebPage", "name": "經營三件事與八塊積木", "url": "https://www.bpo.com.tw/blocks/"},
-    {"@type": "WebPage", "name": "承啟合作案例", "url": "https://www.bpo.com.tw/cases/"},
+    {"@type": "WebPage", "name": "承啟合作案例", "url": "https://www.bpo.com.tw/#cases"},
     {"@type": "WebPage", "name": "觀點分享", "url": "https://www.bpo.com.tw/insights/"}
   ]
 }
@@ -1093,7 +1093,7 @@ nav{max-width:100vw}
 @media(prefers-reduced-motion:reduce){.bk-m1,.bk-m2,.bk-m3w{animation:none}}
 
 
-/* 2026-12-07 SEO：積木說明頁連結、案例卡「看完整案例」 */
+/* 2026-12-07 SEO：積木說明頁連結 */
 .bk-links{margin:20px 0 0;padding:18px 22px;border:1px solid var(--border);border-radius:var(--r8);background:var(--white)}
 .bk-links-h{margin:0 0 10px;font-size:14px;font-weight:700;color:var(--brand);letter-spacing:.04em}
 .bk-links ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px 18px}
@@ -1103,9 +1103,6 @@ nav{max-width:100vw}
 .bk-links a:hover{color:var(--accent);border-color:var(--accent)}
 .bk-links a.bk-links-all{color:var(--accent)}
 @media(max-width:860px){.bk-links ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.case-more{display:inline-block;margin-top:14px;font-size:13.5px;font-weight:700;color:var(--accent);text-decoration:none;border-bottom:1px solid transparent}
-.case-more:hover{border-color:var(--accent)}
-.tab-panel .case-more{display:none}
 
 /* 2026-11-26 架構對齊：四步、財務底板、積木標籤、AI 成果分組 */
 /* 全站中文斷行：只在標點與完整詞組處換行，不把詞或數字片語拆開 */
@@ -1572,10 +1569,9 @@ p,li,.bk-desc,.sig-why{text-wrap:pretty}
       <ul class="case-items">
         <li>工讀生排班與時數結算系統：整合打卡、排班與月結確認，自動產出結算檔與人資系統匯入檔</li>
       </ul>
-      <a class="case-more" href="/cases/manager-development/">看完整案例 →</a>
     </div>
 
-    <div class="case-card role-hr role-train has-ai" data-cats="role-hr role-train stage-g has-ai" data-blocks="制度規範、目標管理" data-title="人資制度從零建立 × 出勤系統數位化">
+    <div class="case-card role-hr role-train has-ai" data-cats="role-hr role-train stage-g has-ai" data-blocks="制度規範、目標管理" data-title="人資制度建置 × 出勤系統數位化">
       <div class="case-leave-badge"><span>建立內部管理規範與績效考核制度，為組織運作奠定基礎</span></div>
       <div class="case-tags">
         <span class="ctag tg-stage-g">成長期</span>
@@ -1583,11 +1579,11 @@ p,li,.bk-desc,.sig-why{text-wrap:pretty}
         <span class="ctag tg-role-train">培訓</span>
       </div>
       <div class="case-company">虛擬 IP 業</div>
-      <div class="case-title">人資制度從零建立 × 出勤系統數位化</div>
+      <div class="case-title">人資制度建置 × 出勤系統數位化</div>
       <div class="case-divider"></div>
       <div class="case-sl">企業情境</div>
       <ul class="case-items">
-        <li>快速成長的新興產業，組織內部各項管理制度需從零建立</li>
+        <li>快速成長的新興產業，組織內部各項管理制度需隨規模逐步建置</li>
         <li>出勤與請假多以訊息回報，資訊分散，核對時間較長</li>
       </ul>
       <div class="case-sl">承啟協助與留下的能力</div>
@@ -1600,7 +1596,6 @@ p,li,.bk-desc,.sig-why{text-wrap:pretty}
       <ul class="case-items">
         <li>出勤系統：整合打卡、請假與特休計算，減少逐筆追蹤與核對</li>
       </ul>
-      <a class="case-more" href="/cases/hr-system-from-scratch/">看完整案例 →</a>
     </div>
 
     <div class="case-card role-biz role-proj has-ai" data-cats="role-biz role-proj stage-m has-ai" data-blocks="整體獎酬、工作流程、業務拓展" data-title="業務制度優化 × AI 提案流程">
@@ -1628,7 +1623,6 @@ p,li,.bk-desc,.sig-why{text-wrap:pretty}
         <li>AI 輔助企劃提案流程：釐清資料輸入、判斷、產出、審核與例外處理的分工</li>
         <li>AI 流程導入規格：完成協作原型與需求規格，作為工具導入及流程驗證基礎</li>
       </ul>
-      <a class="case-more" href="/cases/sales-system-ai-proposal/">看完整案例 →</a>
     </div>
 
     <div class="case-card role-hr role-fin has-ai" data-cats="role-hr role-fin stage-s has-ai" data-blocks="經營戰情室、人事預算、人才適配、工作流程、財務資金" data-title="財務管理升級 × 組織與AI協作">
@@ -1659,7 +1653,6 @@ p,li,.bk-desc,.sig-why{text-wrap:pretty}
         <li>錄用作業生成包：拆解薪資結構並對應核薪資料，讓核決文件格式完整一致</li>
         <li>流程查詢 AI 助理：即時查詢人資制度規範與人資作業流程，縮短日常查詢時間</li>
       </ul>
-      <a class="case-more" href="/cases/finance-upgrade-org-ai/">看完整案例 →</a>
     </div>
 
     <div class="case-card role-fin role-ops role-proj has-ai" data-cats="role-fin role-ops role-proj stage-g has-ai" data-blocks="經營戰情室、工作流程、財務資金" data-title="財務健診 × 進銷存數位化與損益可視化">
@@ -1690,7 +1683,6 @@ p,li,.bk-desc,.sig-why{text-wrap:pretty}
         <li>財務管理儀表板：即時呈現各通路月度損益，減少手動彙整試算表的時間</li>
         <li>品牌記帳系統：科目代碼自動帶出、借貸即時平衡，報表一鍵彙總</li>
       </ul>
-      <a class="case-more" href="/cases/finance-checkup-inventory/">看完整案例 →</a>
     </div>
 
     <div class="case-card role-hr role-ops role-biz role-proj has-ai" data-cats="role-hr role-ops role-biz role-proj stage-g has-ai" data-blocks="整體獎酬、工作配置、工作流程、制度規範、業務拓展、財務資金" data-title="業務制度重整 × 財務流程AI化">
@@ -1722,7 +1714,6 @@ p,li,.bk-desc,.sig-why{text-wrap:pretty}
       <ul class="case-items">
         <li>費用申請 AI 判讀原型：釐清由人判斷、AI 輔助、系統控制與例外處理的分工</li>
       </ul>
-      <a class="case-more" href="/cases/sales-restructure-finance-ai/">看完整案例 →</a>
     </div>
 
     <div class="case-card role-hr role-train" data-cats="role-hr role-train stage-s" data-blocks="策略藍圖、人才適配、業務拓展" data-title="第二成長曲線規劃 × 人才養成">
@@ -1746,7 +1737,6 @@ p,li,.bk-desc,.sig-why{text-wrap:pretty}
         <li>培育內部人資夥伴，建立企業校園招募管道</li>
         <li>成立公司社團，促進新進與資深夥伴跨團隊交流</li>
       </ul>
-      <a class="case-more" href="/cases/second-growth-curve-talent/">看完整案例 →</a>
     </div>
 
     <div class="case-card role-hr role-ops role-train role-proj" data-cats="role-hr role-ops role-train role-proj stage-m" data-blocks="工作配置、工作流程、人才適配" data-title="組織重整 × 團隊再定位">
@@ -1772,7 +1762,6 @@ p,li,.bk-desc,.sig-why{text-wrap:pretty}
         <li>建立部門作業 SOP，降低溝通與協作摩擦</li>
         <li>重新規劃招募與培訓，補足關鍵職務所需的能力</li>
       </ul>
-      <a class="case-more" href="/cases/org-restructure/">看完整案例 →</a>
     </div>
 
     <div class="case-card role-hr role-train role-proj" data-cats="role-hr role-train role-proj stage-m" data-blocks="制度規範、人才適配、財務資金" data-title="IPO 籌備 × 制度建置與人才培育">
@@ -1796,7 +1785,6 @@ p,li,.bk-desc,.sig-why{text-wrap:pretty}
         <li>建立內控文件教育訓練體系，完成 IPO 前置自行診斷</li>
         <li>規劃新進夥伴的培育架構與學習路徑，提升留任穩定度</li>
       </ul>
-      <a class="case-more" href="/cases/ipo-readiness/">看完整案例 →</a>
     </div>
 
     <div class="case-card role-fin role-ops role-proj" data-cats="role-fin role-ops role-proj stage-g" data-blocks="財務資金、工作流程、經營戰情室" data-title="募資規劃 × 財務營運制度化">
@@ -1821,7 +1809,6 @@ p,li,.bk-desc,.sig-why{text-wrap:pretty}
         <li>建立管理數據、現金與付款節奏，提升財務決策穩定度</li>
         <li>改善物流與逆物流流程，並與營運指標、組織配置相互對應</li>
       </ul>
-      <a class="case-more" href="/cases/fundraising-finance-ops/">看完整案例 →</a>
     </div>
 
     <div class="case-card role-fin role-ops role-mkt" data-cats="role-fin role-ops role-mkt stage-m" data-blocks="策略藍圖、目標管理、工作配置、財務資金、品牌市場" data-title="總部治理 × 跨據點營運整合">
@@ -1847,7 +1834,6 @@ p,li,.bk-desc,.sig-why{text-wrap:pretty}
         <li>建立會議、任務追蹤與專案盤點機制，提升跨據點協作效率</li>
         <li>完成組織與部門職能盤點，釐清各職務的職責與協作方式</li>
       </ul>
-      <a class="case-more" href="/cases/hq-governance-multisite/">看完整案例 →</a>
     </div>
 
     <div class="case-card role-fin" data-cats="role-fin stage-s" data-blocks="財務資金、策略藍圖" data-title="轉型募資 × 投資價值重構">
@@ -1870,7 +1856,6 @@ p,li,.bk-desc,.sig-why{text-wrap:pretty}
         <li>編製營運計畫書、財務預測與估值架構，整合無形資產的投資價值</li>
         <li>規劃投資人溝通重點與募資應對資料，完整呈現未來成長路徑</li>
       </ul>
-      <a class="case-more" href="/cases/transformation-fundraising/">看完整案例 →</a>
     </div>
 
     <div class="case-card role-fin" data-cats="role-fin stage-g" data-blocks="財務資金、制度規範" data-title="募資架構 × 財務治理建置">
@@ -1893,7 +1878,6 @@ p,li,.bk-desc,.sig-why{text-wrap:pretty}
         <li>完成募資方案、投資人問答與資料室準備，支援資本合作</li>
         <li>建立公司治理、決策授權與法遵流程，補足基礎財務管理架構</li>
       </ul>
-      <a class="case-more" href="/cases/fundraising-governance/">看完整案例 →</a>
     </div>
 
     <div class="case-card role-fin role-ops" data-cats="role-fin role-ops stage-g" data-blocks="財務資金、策略藍圖、工作配置" data-title="股權募資規劃 × 組織成長承接">
@@ -1917,7 +1901,6 @@ p,li,.bk-desc,.sig-why{text-wrap:pretty}
         <li>梳理市場擴張、產品佈局與組織需求，排出策略的優先順序</li>
         <li>依策略優先順序調整組織分工與管理節奏，支持後續成長</li>
       </ul>
-      <a class="case-more" href="/cases/equity-fundraising-growth/">看完整案例 →</a>
     </div>
 
   </div><!-- /cases-grid -->
@@ -2365,7 +2348,7 @@ const AI_SYS = [
    "自動匯入政府行事曆，省去手動下載與上傳",
    "連續工作天數自動提醒，協助留意一例一休規定"
   ],
-  "caseTitle": "人資制度從零建立 × 出勤系統數位化",
+  "caseTitle": "人資制度建置 × 出勤系統數位化",
   "block": "制度規範、工作流程"
  },
  {
